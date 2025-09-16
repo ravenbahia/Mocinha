@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jornal do Amor - Edição Especial</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: 'Crimson Text', serif;
+    background-color: #f5f1e6;
+    color: #4a3c28;
+    overflow-x: hidden;
+    line-height: 1.8;
+}
+h1,h2,h3 {
+    font-family: 'Playfair Display', serif;
+}
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #f9f5ec;
+    border-bottom: 4px solid #d4af37;
+}
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+header p {
+    font-size: 1.25rem;
+    font-style: italic;
+}
+nav button {
+    margin: 0 0.5rem;
+}
+.page {
+    display: none;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+.page.active {
+    display: block;
+}
+.elegant-border {
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    background-color: #fffaf0;
+}
+.text-justify {
+    text-align: justify;
+}
+.text-center {
+    text-align: center;
+}
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #f9f5ec;
+    border-top: 4px solid #d4af37;
+}
+
+/* Flip card estilos */
+.flip-card {
+    background-color: transparent;
+    width: 16rem;
+    height: 16rem;
+    perspective: 1000px;
+    margin: 1rem auto;
+}
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner,
+.flip-card.active .flip-card-inner {
+    transform: rotateY(180deg) scale(1.1);
+}
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 8px;
+}
+.flip-card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.flip-card-back {
+    background-color: #fffaf0;
+    color: #4a3c28;
+    transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    font-style: italic;
+    overflow-y: auto;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>JORNAL do Amor - EDIÇÃO Especial</h1>
+    <p>Data de publicação: 25/10/2025 | Edição Nº1 – Exclusiva para a Pessoa mais incrível: Bárbara Beatriz Santos de Oliveira</p>
+    <nav>
+        <button id="page1-btn" class="bg-gold-600 text-white px-4 py-2 rounded">Capa</button>
+        <button id="page2-btn" class="bg-gold-600 text-white px-4 py-2 rounded">Linha do Tempo</button>
+        <button id="page3-btn" class="bg-gold-600 text-white px-4 py-2 rounded">Flashes do Coração</button>
+        <button id="page4-btn" class="bg-gold-600 text-white px-4 py-2 rounded">Entrevista</button>
+        <button id="page5-btn" class="bg-gold-600 text-white px-4 py-2 rounded">Classificados & Previsão</button>
+    </nav>
+</header>
+
+<!-- Página 1: Manchete Principal -->
+<div id="page1" class="page active">
+    <div class="elegant-border">
+        <h2 class="text-2xl text-center mb-4">MANCHETE PRINCIPAL</h2>
+        <p>
+        Samara Victoria e Bárbara Beatriz comemoram um ano de uma história marcada por amor, cumplicidade e infinitos sorrisos.
+        </p>
+        <p>
+        No dia 25 de outubro de 2024, duas meninas resolveram se dar uma chance, talvez muito tímidas no começo, talvez meio assustadas com a intensidade, mas com algo em comum: o coração querendo ficar.
+        Hoje, um ano depois, Samara e Bárbara celebram 365 dias de tudo: amor, risos, aprendizados, algumas briguinhas bobas (claro), reconciliações deliciosas, conversas profundas e uma certeza bonita, a de que o amor entre elas vale muito a pena.
+        </p>
+        <p>
+        Amor, às vezes me pego pensando: e se não tivesse acontecido e se naquele dia 04/08, tivesse acontecido apenas a ficada e a gente não tivesse tentado algo mais? Por diversos motivos e posso citar vários, a gente era totalmente opostas. Porém, vendo agora, valeu muito a pena ter tido paciência e ter mudado por você. Aquela apenas ficada e insistência depois transformou você em uma das pessoas mais importantes da minha vida, a mulher que faz meus olhos brilharem e a que eu tenho certeza que, se eu não casar, vou endoidar, kkk.
+        </p>
+    </div>
+</div>
+
+<!-- Página 2: Linha do Tempo -->
+<div id="page2" class="page">
+    <div class="elegant-border">
+        <h2 class="text-2xl text-center mb-4">LINHA DO TEMPO DO RELACIONAMENTO</h2>
+        <ul class="text-justify">
+            <li>04/08/2024 - Nosso primeiro beijo</li>
+            <li>24/09/2024 – Primeiro “eu te amo”</li>
+            <li>25/10/2024 – Samara e Bárbara decidiram que o "ficar" virou algo sério 💘</li>
+            <li>08/04/2025 – Primeiro perrengue + superação</li>
+            <li>14/06/2025 - Nosso primeiro jantar</li>
+            <li>03/08/2025 - Apresentei você pra minha família</li>
+            <li>23/08/2025 – Show J&M</li>
+            <li>25/10/2025 – Um ano de amor, parceria e planos pro futuro</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Página 3: Flashes do Coração -->
+<div id="page3" class="page">
+    <div class="elegant-border text-center">
+        <h2 class="text-2xl mb-6">ALGUNS FLASHES QUE O CORAÇÃO REGISTROU</h2>
+
+        <!-- Flash 1 -->
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://i.postimg.cc/gXsSppkt/olho.jpg" alt="olho"/>
+                </div>
+                <div class="flip-card-back">
+                    Você sabe que eu amo todas as nossas fotos, mas essa se tornou uma das minhas favoritas, gosto dela porque dá pra ver nos meus olhos o quanto eu te admiro e te amo. Inclusive virou meu papel de parede.
+                </div>
+            </div>
+        </div>
+
+        <!-- Flash 2 -->
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://i.postimg.cc/FfjCP3t4/sj.jpg" alt="sj"/>
+                </div>
+                <div class="flip-card-back">
+                    O tanto que amei passar o São João com você, nossa primeira data comemorativa juntas. Logo no nosso primeiro dia já tivemos a bomba que sua avó sabia que eu estava lá. Pensei que ia dar errado mas acabou dando tudo certo.
+                </div>
+            </div>
+        </div>
+
+        <!-- Flash 3 -->
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://i.postimg.cc/G8d76trs/dormindo.jpg" alt="dormindo"/>
+                </div>
+                <div class="flip-card-back">
+                    A noite que eu dormi com teu abraço e pensei: “é aqui”. Não foi bem no seu abraço porque estávamos separados pelo sofá, kkk. Mas aí percebi que faria de tudo por você.
+                </div>
+            </div>
+        </div>
+
+        <!-- Flash 4 -->
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://i.postimg.cc/DmfpgSB9/12.jpg" alt="12"/>
+                </div>
+                <div class="flip-card-back">
+                    Nosso primeiro Dia dos Namorados juntas, não comemoramos no dia, mas sim no final de semana. Provamos comidas estranhas e bebemos drinks muito bons. Foi uma experiência que vai ficar sempre na minha memória, suas risadas e nossas conversas daquele dia.
+                </div>
+            </div>
+        </div>
+
+        <!-- Flash 5 -->
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://i.postimg.cc/JHhT4Fsr/cabelo.jpg" alt="cabelo"/>
+                </div>
+                <div class="flip-card-back">
+                    Esse dia foi perfeito, você como sempre sendo minha parceira nos jogos, pude estar de chamego com você, mas a gente deu um deslize: deixamos sua mãe ver a gente. No fundo eu queria que ela soubesse da gente, mas não daquela maneira, não de supetão. Depois desse dia só foi ladeira abaixo. Porém superamos e estamos aqui hoje.
+                </div>
+            </div>
+        </div>
+
+        <!-- Flash 6 -->
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="https://i.postimg.cc/87f06xts/format.jpg" alt="formatura"/>
+                </div>
+                <div class="flip-card-back">
+                    Nossa formatura, não conseguimos nos ver quando acabou, porém foi um dia especial para nós duas e fizemos parte uma da outra. Ali estava acabando o lugar onde a gente se conheceu e se implicou muito. Todo dia de manhã eu te via, os serviços para te fazer companhia e suas danças com sua turma, kkk. Mas sou grata por ter conseguido viver o último ano com o amor da minha vida.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Página 4: Entrevista -->
+<div id="page4" class="page">
+    <div class="elegant-border text-justify">
+        <h2 class="text-2xl text-center mb-4">Entrevista Exclusiva</h2>
+        <p><strong>PALAVRAS DE SAMARA</strong></p>
+        <p>Mocinha, eu te amo. E amo o jeito que você me olha quando acha graça de mim. Amo tua voz, AMO SEU SORRISO, teu abraço, amo dormir no seu colo. Amo como você me aguenta e tem paciência comigo. Esse ano foi um turbilhão de sentimentos, e eu escolheria viver cada um deles com você de novo. Nesse ano com você eu APRENDI o que era amor de verdade, APRENDI QUE AS COISAS ACONTECEM NA HORA CERTA, QUE PODEMOS MUDAR, SIM, POR QUEM A GENTE AMA e que uma pessoa pode se tornar nosso lar. Porque você se tornou meu lugar de paz e meu lar. Eu espero ser o teu também. Amor, você me ensinou o que é um amor tranquilo e verdadeiro, em você eu encontrei um colo, risos, a gente se tornou aquele tipo de amor que dá paz só de ouvir a voz.</p>
+    </div>
+</div>
+
+<!-- Página 5: Classificados & Previsão -->
+<div id="page5" class="page">
+    <div class="elegant-border text-justify">
+        <h2 class="text-2xl text-center mb-4">Classificados do Coração</h2>
+        <p>Anúncio: Samara procura por mais beijos de olhos fechados, domingos preguiçosos, mãos dadas em silêncio, cheirinho no cangote e beijinho de skimo.</p>
+        <p>Oferta válida por tempo indeterminado: carinho sem cobrança, apoio sem medida e um amor que não cansa de ser amor.</p>
+        <h2 class="text-2xl text-center mt-8 mb-4">Previsão para os Próximos 365 Dias</h2>
+        <p>Temperatura estável, com calor humano vindo de abraços sinceros. Chances altíssimas de mais 365 dias de implicância, lerdeza, parceria, frescura, drama e muito amor. E o melhor: previsão de uma vida toda pela frente.</p>
+    </div>
+</div>
+
+<footer>
+    <p>Com todo o meu amor, Hoje e Sempre. ♥</p>
+    <p>Criado com carinho para celebrar nosso amor.</p>
+</footer>
+
+<script>
+// Navegação entre páginas
+document.getElementById('page1-btn').addEventListener('click', () => { showPage('page1'); });
+document.getElementById('page2-btn').addEventListener('click', () => { showPage('page2'); });
+document.getElementById('page3-btn').addEventListener('click', () => { showPage('page3'); });
+document.getElementById('page4-btn').addEventListener('click', () => { showPage('page4'); });
+document.getElementById('page5-btn').addEventListener('click', () => { showPage('page5'); });
+
+function showPage(pageId){
+    document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+}
+
+// Toggle flip cards ao clicar
+document.querySelectorAll('.flip-card').forEach(card => {
+    card.addEventListener('click', () => {
+        card.classList.toggle('active');
+    });
+});
+</script>
+
+</body>
+</html>
